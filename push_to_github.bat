@@ -32,9 +32,8 @@ echo [3/3] git push origin main
 git push -u origin main
 if errorlevel 1 (
   echo.
-  echo [ERROR] Push failed. On GitHub, create an empty repo named EQ_LOOP under mecca21c-blip,
-  echo         then sign in when Git asks ^(HTTPS^) and run this batch again.
-  echo         https://github.com/new
+  echo [ERROR] Push failed. Check repo mecca21c-blip/eq_loop and GitHub login ^(HTTPS^).
+  echo         https://github.com/mecca21c-blip/eq_loop
   exit /b 1
 )
 
